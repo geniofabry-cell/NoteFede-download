@@ -10,7 +10,7 @@
   <script>
     // Indirizzi quasi giusti: "/balancefede/" → "/balancefede", "/Privacy" → "/privacy".
     (function () {
-      var p = location.pathname, known = ['/balancefede', '/privacy', '/termini', '/invito', '/banca'];
+      var p = location.pathname, known = ['/balance', '/balancefede', '/privacy', '/termini', '/invito', '/banca'];
       var clean = p.replace(/\/+$/, '').replace(/\.html$/i, '').toLowerCase();
       if (clean === '' || clean === '/index') return location.replace('/' + location.hash);
       if (known.indexOf(clean) >= 0 && clean !== p) location.replace(clean + location.search + location.hash);
@@ -26,7 +26,7 @@
       <h1>Pagina non trovata</h1>
       <p class="lead">L'indirizzo che hai aperto non esiste. Forse cercavi una di queste:</p>
       <a class="btn" href="/">NoteFede</a>
-      <div class="sub"><a href="/balancefede">BalanceFede</a> · <a href="/privacy">Privacy</a> · <a href="/termini">Termini di servizio</a></div>
+      <div class="sub"><a href="/balance">Balance</a> · <a href="/privacy">Privacy</a> · <a href="/termini">Termini di servizio</a></div>
     </section>
   </main>
 </body>

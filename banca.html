@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Collegamento banca · BalanceFede</title>
-  <meta name="description" content="Ritorno dal consenso della banca verso BalanceFede sul tuo computer.">
+  <title>Collegamento banca · Balance</title>
+  <meta name="description" content="Ritorno dal consenso della banca verso Balance sul tuo computer.">
   <meta name="robots" content="noindex">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="/balancefede.png">
@@ -18,23 +18,23 @@
 </head>
 <body>
   <header class="top">
-    <div class="wrap"><a class="brand" href="/balancefede"><img src="/balancefede.png" alt="">BalanceFede</a></div>
+    <div class="wrap"><a class="brand" href="/balance"><img src="/balancefede.png" alt="">Balance</a></div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <img src="/balancefede.png" alt="Logo di BalanceFede">
-      <h1 id="title">Torno a BalanceFede…</h1>
-      <p class="lead" id="lead">La banca ha risposto: passo la risposta a BalanceFede sul tuo computer.</p>
+      <img src="/balancefede.png" alt="Logo di Balance">
+      <h1 id="title">Torno a Balance…</h1>
+      <p class="lead" id="lead">La banca ha risposto: passo la risposta a Balance sul tuo computer.</p>
       <div>
-        <a class="btn green" id="open" href="#">Torna a BalanceFede</a>
+        <a class="btn green" id="open" href="#">Torna a Balance</a>
         <button class="btn" id="copy" type="button">Copia l'indirizzo</button>
       </div>
       <p class="sub" id="err" hidden></p>
       <ol class="steps note">
-        <li>BalanceFede deve essere aperto, con il collegamento alla banca avviato da meno di 15 minuti.</li>
-        <li>Se il browser dice che non riesce a connettersi, torna indietro, premi <strong>Copia l'indirizzo</strong> e incollalo in BalanceFede → Impostazioni → Collegamento banca.</li>
-        <li>Questa pagina non salva e non invia nulla: inoltra la risposta solo al tuo computer (indirizzo 127.0.0.1). Il codice da solo non serve a niente senza la chiave che sta in BalanceFede.</li>
+        <li>Balance deve essere aperto, con il collegamento alla banca avviato da meno di 15 minuti.</li>
+        <li>Se il browser dice che non riesce a connettersi, torna indietro, premi <strong>Copia l'indirizzo</strong> e incollalo in Balance → Impostazioni → Collegamento banca.</li>
+        <li>Questa pagina non salva e non invia nulla: inoltra la risposta solo al tuo computer (indirizzo 127.0.0.1). Il codice da solo non serve a niente senza la chiave che sta in Balance.</li>
       </ol>
     </section>
   </main>
@@ -42,7 +42,7 @@
   <footer>
     <div class="wrap">
       <span>© 2026 NoteFede</span>
-      <a href="/balancefede">BalanceFede</a>
+      <a href="/balance">Balance</a>
       <a href="/privacy#banca">Privacy del collegamento banca</a>
     </div>
   </footer>
@@ -66,7 +66,7 @@
       var copy = document.getElementById('copy');
       if (!out.get('state') || !(out.get('code') || out.get('error'))) {
         document.getElementById('title').textContent = 'Indirizzo non valido';
-        document.getElementById('lead').textContent = 'Questa pagina si apre da sola dopo il consenso in banca avviato da BalanceFede. Ricomincia da BalanceFede → Impostazioni → Collegamento banca.';
+        document.getElementById('lead').textContent = 'Questa pagina si apre da sola dopo il consenso in banca avviato da Balance. Ricomincia da Balance → Impostazioni → Collegamento banca.';
         open.hidden = true;
         copy.hidden = true;
         return;
